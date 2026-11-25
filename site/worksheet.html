@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>5. Printable workflow worksheet — Simple AI Automation Guide</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  .sheet-header {
+    text-align: center;
+    margin-bottom: 1rem;
+    border-bottom: 2px solid var(--ink);
+    padding-bottom: 0.5rem;
+  }
+  .sheet-header h1 {
+    font-size: 1.5rem;
+    margin: 0 0 0.25rem 0;
+  }
+  .sheet-sub {
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin: 0;
+  }
+  .print-note {
+    text-align: center;
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin: 1rem 0;
+  }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+
+<header class="site-header site no-print">
+  <div class="site-title">Simple AI Automation Guide</div>
+  <p class="site-tagline">Plain English, step by step &middot; Chapter 5 of 5</p>
+  <p class="site-credit">Created by <strong>Asdale Dynamics, LLC</strong> &middot; Indiana, formed October 2026</p>
+</header>
+
+<nav class="site no-print">
+  <ol>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="intro.html">1. What is AI automation?</a></li>
+    <li><a href="connecting-apps.html">2. Connecting apps (no-code)</a></li>
+    <li><a href="scheduling.html">3. Scheduling tasks</a></li>
+    <li><a href="humans-in-the-loop.html">4. Humans in the loop</a></li>
+    <li><a href="worksheet.html" class="active">5. Printable worksheet</a></li>
+  </ol>
+</nav>
+
+<main class="site" id="content">
+  <div class="sheet-header no-print">
+    <h1>Printable workflow worksheet</h1>
+    <p class="sheet-sub">Simple AI Automation Guide &middot; Asdale Dynamics, LLC</p>
+  </div>
+
+  <p class="print-note no-print">Print this page and fill it in by hand before you build your first automation. One worksheet per automation.</p>
+
+  <div class="worksheet">
+    <div class="sheet-header">
+      <h1>Printable workflow worksheet</h1>
+      <p>Simple AI Automation Guide &middot; Asdale Dynamics, LLC</p>
+    </div>
+
+    <p><strong>Automation name:</strong> <span class="fill-line"></span></p>
+    <p><strong>Date started:</strong> <span class="fill-line"></span> &nbsp;&nbsp; <strong>Built by:</strong> <span class="fill-line"></span></p>
+
+    <fieldset>
+      <legend>Part 1: The task</legend>
+      <p><strong>What repetitive task do you want to automate?</strong></p>
+      <textarea rows="3"></textarea>
+      <p><strong>How often does it happen?</strong></p>
+      <label><input type="checkbox"> Daily</label>
+      <label><input type="checkbox"> Weekly</label>
+      <label><input type="checkbox"> Monthly</label>
+      <label><input type="checkbox"> Other: <input type="text" style="width:140px; display:inline;"></label>
+      <p><strong>How long does it take you each time?</strong> <span class="fill-line"></span> minutes</p>
+      <p><strong>Is it boring/annoying (good candidate) or emotionally loaded (not a good candidate)?</strong></p>
+      <label><input type="checkbox"> Boring/annoying</label>
+      <label><input type="checkbox"> Emotionally loaded</label>
+    </fieldset>
+
+    <fieldset>
+      <legend>Part 2: The flow</legend>
+      <p><strong>Trigger (when it starts):</strong><br>Example: "New email with attachment in Gmail"</p>
+      <textarea rows="2"></textarea>
+      <p><strong>Action 1 (first thing that happens):</strong><br>Example: "Save attachment to Google Drive"</p>
+      <textarea rows="2"></textarea>
+      <p><strong>Action 2 (if any):</strong><br>Example: "Send me a Slack message"</p>
+      <textarea rows="2"></textarea>
+      <p><strong>AI step (if any):</strong><br>Example: "Summarize the email in two sentences"</p>
+      <textarea rows="2"></textarea>
+    </fieldset>
+
+    <fieldset>
+      <legend>Part 3: Human in the loop</legend>
+      <p><strong>Does a person need to review before anything important happens?</strong></p>
+      <label><input type="checkbox"> Yes — what and when: <input type="text" style="width:260px;"></label>
+      <label style="margin-top:0.5rem;"><input type="checkbox"> No — why it is safe to run unattended: <input type="text" style="width:260px;"></label>
+      <p><strong>Where will you review it?</strong> (Gmail drafts folder, Make dashboard, etc.)</p>
+      <textarea rows="2"></textarea>
+      <p><strong>Kill switch:</strong> How will you turn it off if something goes wrong?</p>
+      <label><input type="checkbox"> Turn off the Zap/scenario</label>
+      <label><input type="checkbox"> Disconnect the app</label>
+      <label style="margin-top:0.25rem;"><input type="checkbox"> Other: <input type="text" style="width:180px;"></label>
+    </fieldset>
+
+    <fieldset>
+      <legend>Part 4: Safety check</legend>
+      <p>Tick each box before you turn it on:</p>
+      <ul class="safety-list">
+        <li><label><input type="checkbox"> I tested the trigger step and saw real data</label></li>
+        <li><label><input type="checkbox"> I tested every action step</label></li>
+        <li><label><input type="checkbox"> No passwords, API keys, or client/patient data are in any step description</label></li>
+        <li><label><input type="checkbox"> I checked the time zone for scheduled runs</label></li>
+        <li><label><input type="checkbox"> I know where to find the off switch</label></li>
+        <li><label><input type="checkbox"> Nothing here involves medical diagnosis, legal advice, or moving money</label></li>
+      </ul>
+    </fieldset>
+
+    <fieldset>
+      <legend>Part 5: Review after one week</legend>
+      <p><strong>Date reviewed:</strong> <span class="fill-line"></span></p>
+      <p><strong>Is it saving time?</strong></p>
+      <label><input type="checkbox"> Yes</label>
+      <label><input type="checkbox"> No</label>
+      <label><input type="checkbox"> Not sure</label>
+      <p><strong>Any mistakes or surprises?</strong></p>
+      <textarea rows="2"></textarea>
+      <p><strong>Should I keep it, change it, or turn it off?</strong></p>
+      <label><input type="checkbox"> Keep</label>
+      <label><input type="checkbox"> Change</label>
+      <label style="margin-top:0.25rem;"><input type="checkbox"> Turn off</label>
+      <p><strong>Notes:</strong></p>
+      <textarea rows="2"></textarea>
+    </fieldset>
+
+    <fieldset>
+      <legend>My active automations list</legend>
+      <p>Keep this somewhere visible. Review once a month.</p>
+      <table>
+        <thead>
+          <tr><th>Name</th><th>Apps connected</th><th>Schedule</th><th>On/Off</th><th>Last reviewed</th></tr>
+        </thead>
+        <tbody>
+          <tr><td></td><td></td><td></td><td></td><td></td></tr>
+          <tr><td></td><td></td><td></td><td></td><td></td></tr>
+          <tr><td></td><td></td><td></td><td></td><td></td></tr>
+          <tr><td></td><td></td><td></td><td></td><td></td></tr>
+        </tbody>
+      </table>
+    </fieldset>
+
+    <p style="margin-top:1.5rem; font-size:0.85rem; color:var(--muted); border-top:1px solid var(--line); padding-top:0.5rem;">
+      Credit: Asdale Dynamics, LLC (Indiana, formed October 2026). Beginner-friendly AI education, books, and practical tools. Education only — not medical, legal, or financial advice.
+    </p>
+  </div>
+</main>
+
+<footer class="site no-print">
+  <p><span class="credit">Credit:</span> Asdale Dynamics, LLC — beginner-friendly AI education, books, and practical tools. Indiana, formed October 2026.</p>
+  <p>Licensed under the MIT License. Copyright (c) 2026 Asdale Dynamics, LLC. See <a href="../LICENSE">LICENSE</a>.</p>
+</footer>
+</body>
+</html>

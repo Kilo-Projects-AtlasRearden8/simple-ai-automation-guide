@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>4. Keeping humans in the loop — Simple AI Automation Guide</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+
+<header class="site-header site">
+  <div class="site-title">Simple AI Automation Guide</div>
+  <p class="site-tagline">Plain English, step by step &middot; Chapter 4 of 5</p>
+  <p class="site-credit">Created by <strong>Asdale Dynamics, LLC</strong> &middot; Indiana, formed October 2026</p>
+</header>
+
+<nav class="site">
+  <ol>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="intro.html">1. What is AI automation?</a></li>
+    <li><a href="connecting-apps.html">2. Connecting apps (no-code)</a></li>
+    <li><a href="scheduling.html">3. Scheduling tasks</a></li>
+    <li><a href="humans-in-the-loop.html" class="active">4. Humans in the loop</a></li>
+    <li><a href="worksheet.html">5. Printable worksheet</a></li>
+  </ol>
+</nav>
+
+<main class="site" id="content">
+  <h1>Keeping humans in the loop</h1>
+
+  <p>"Human in the loop" means a person reviews and approves something before the automation finishes its most important step. You stay in charge. The computer does the prep work; you make the call.</p>
+
+  <h2>Why it matters</h2>
+  <p>Automation is fast. People are careful. Combining them means:</p>
+  <ul>
+    <li>The computer drafts; you edit.</li>
+    <li>The computer sorts; you confirm.</li>
+    <li>The computer sends a draft email; you click Send.</li>
+  </ul>
+  <p>This is especially important with AI, because AI can sound confident while being wrong. A human reviewer catches mistakes before they reach anyone else.</p>
+
+  <h2>The review gate pattern</h2>
+  <p>A review gate is a checkpoint where the automation pauses and waits for you.</p>
+  <p>Typical review-gate flow:</p>
+  <ol>
+    <li><strong>Trigger:</strong> New form submission arrives.</li>
+    <li><strong>AI step:</strong> Draft a reply email based on the submission.</li>
+    <li><strong>Pause:</strong> Save the draft to a folder or send it to you as a notification. Do NOT send it yet.</li>
+    <li><strong>You:</strong> Open the draft, edit if needed, click Send.</li>
+    <li><strong>Optional final step:</strong> Log that you handled it.</li>
+  </ol>
+
+  <h2>Step-by-step: review gate in Zapier</h2>
+  <p>We will build a flow where a new Google Form response creates a Gmail draft — but you send it.</p>
+
+  <h3>Step 1: Trigger</h3>
+  <ol>
+    <li>New Zap. Trigger: <strong>Google Forms</strong> — "New Response."</li>
+    <li>Connect your Google account. Test the trigger.</li>
+  </ol>
+
+  <h3>Step 2: Draft the reply (AI step)</h3>
+  <ol>
+    <li>Add step: <strong>AI by Zapier</strong> (or "Write text" / "Draft email").</li>
+    <li>Prompt example:</li>
+  </ol>
+  <pre>Write a friendly, short reply email to this form submission. Thank them for reaching out, say someone will follow up within one business day, and ask what they would like to discuss. Keep it under 60 words.
+
+Submission details: {{form responses}}</pre>
+  <ol start="3">
+    <li>Test the step. Read the draft carefully.</li>
+  </ol>
+
+  <h3>Step 3: Pause for you</h3>
+  <ol>
+    <li>Add step: <strong>Gmail</strong> — "Create Draft."</li>
+    <li>Fill in:
+      <ul>
+        <li><strong>To:</strong> The submitter's email from the form.</li>
+        <li><strong>Subject:</strong> "Thanks for reaching out"</li>
+        <li><strong>Body:</strong> The AI-generated draft from the previous step.</li>
+      </ul>
+    </li>
+    <li>Test. Confirm the draft appears in Gmail — but nothing was sent.</li>
+  </ol>
+
+  <h3>Step 4: You send it</h3>
+  <p>Open Gmail, find the draft, read it, make any changes, and click Send.</p>
+
+  <h3>Step 5: Optional log</h3>
+  <p>Add a final step: <strong>Google Sheets</strong> — "Create Spreadsheet Row." Log the date, the submitter's name, and "Handled by human." This creates a paper trail.</p>
+
+  <h2>Kill switch</h2>
+  <p>Every automation should have a way to stop it quickly:</p>
+  <ul>
+    <li>In Zapier: turn the Zap off.</li>
+    <li>In Make: turn the scenario off.</li>
+    <li>Keep a list of your active automations somewhere you can find it (the worksheet in Chapter 5 helps).</li>
+  </ul>
+  <p>If an automation ever behaves unexpectedly, turn it off first, investigate later.</p>
+
+  <h2>What should always have a human in the loop</h2>
+  <ul>
+    <li>Sending emails or messages to clients, patients, or customers</li>
+    <li>Posting publicly (social media, reviews, listings)</li>
+    <li>Spending money or moving money</li>
+    <li>Anything involving health information, legal documents, or personal identifiers</li>
+    <li>Anything where a mistake would embarrass someone or cause real harm</li>
+  </ul>
+
+  <h2>What can run without a human</h2>
+  <ul>
+    <li>Saving email attachments to a folder</li>
+    <li>Logging form responses to a spreadsheet</li>
+    <li>Setting calendar reminders for yourself</li>
+    <li>Summarizing articles for your own reading (not for sharing)</li>
+  </ul>
+  <p>If you are unsure, add a human review step. It costs one minute and prevents many headaches.</p>
+
+  <p><a href="worksheet.html">Next chapter: Printable workflow worksheet &rarr;</a></p>
+</main>
+
+<footer class="site">
+  <p><span class="credit">Credit:</span> Asdale Dynamics, LLC — beginner-friendly AI education, books, and practical tools. Indiana, formed October 2026.</p>
+  <p>Licensed under the MIT License. Copyright (c) 2026 Asdale Dynamics, LLC. See <a href="../LICENSE">LICENSE</a>.</p>
+</footer>
+</body>
+</html>

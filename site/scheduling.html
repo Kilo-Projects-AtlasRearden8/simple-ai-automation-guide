@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3. Scheduling tasks — Simple AI Automation Guide</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+
+<header class="site-header site">
+  <div class="site-title">Simple AI Automation Guide</div>
+  <p class="site-tagline">Plain English, step by step &middot; Chapter 3 of 5</p>
+  <p class="site-credit">Created by <strong>Asdale Dynamics, LLC</strong> &middot; Indiana, formed October 2026</p>
+</header>
+
+<nav class="site">
+  <ol>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="intro.html">1. What is AI automation?</a></li>
+    <li><a href="connecting-apps.html">2. Connecting apps (no-code)</a></li>
+    <li><a href="scheduling.html" class="active">3. Scheduling tasks</a></li>
+    <li><a href="humans-in-the-loop.html">4. Humans in the loop</a></li>
+    <li><a href="worksheet.html">5. Printable worksheet</a></li>
+  </ol>
+</nav>
+
+<main class="site" id="content">
+  <h1>Scheduling tasks</h1>
+
+  <p>Some automations should run when something happens (an email arrives). Others should run on a timer — every morning, every Friday, once a month. That is scheduling.</p>
+
+  <h2>Where scheduling lives</h2>
+  <p>No-code tools include scheduling built in:</p>
+  <table>
+    <thead>
+      <tr><th>Tool</th><th>Scheduling option</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Zapier</td><td>"Schedule by Zapier" trigger (daily, weekly, monthly, hourly on paid plans)</td></tr>
+      <tr><td>Make</td><td>Scheduled scenario (minutes, hours, days, weeks, months)</td></tr>
+      <tr><td>Power Automate</td><td>Recurrence trigger</td></tr>
+      <tr><td>IFTTT</td><td>Schedule-based applets</td></tr>
+    </tbody>
+  </table>
+  <p>You can also schedule on your own computer, but for beginners, using the no-code tool's built-in scheduler is easiest because everything stays in one place.</p>
+
+  <h2>Step-by-step: a scheduled Zap</h2>
+  <p>We will build a Zap that sends you a gentle Monday-morning email: "Here are three automation ideas for this week."</p>
+
+  <h3>Step 1: Create a new Zap</h3>
+  <p>Name it "Weekly automation ideas."</p>
+
+  <h3>Step 2: Choose the trigger</h3>
+  <ol>
+    <li>Search for <strong>Schedule</strong>.</li>
+    <li>Select <strong>Every Week</strong> (or Every Day / Every Month).</li>
+    <li>Choose the day and time — for example, Monday at 9:00 AM in your time zone.</li>
+    <li>Click <strong>Continue</strong> and <strong>Test trigger</strong>.</li>
+  </ol>
+
+  <h3>Step 3: Choose the action</h3>
+  <ol>
+    <li>Search for <strong>Gmail</strong> (or whatever email app you use).</li>
+    <li>Select <strong>Send Email</strong>.</li>
+    <li>Fill in:
+      <ul>
+        <li><strong>To:</strong> Your email address.</li>
+        <li><strong>Subject:</strong> "Automation ideas for {{date}}" — Zapier will insert the date automatically.</li>
+        <li><strong>Body:</strong> Write a short, friendly message. Example:</li>
+      </ul>
+    </li>
+  </ol>
+  <pre>Hi there,
+
+Here are three small automation ideas for this week:
+
+1. Save email attachments to a folder automatically.
+2. Summarize long email threads before reading them.
+3. Log new form responses to a spreadsheet.
+
+Pick one and try it for 15 minutes.
+
+— Your automation assistant</pre>
+  <ol start="4">
+    <li>Click <strong>Continue</strong> and <strong>Test action</strong>. Check your inbox.</li>
+    <li>Click <strong>Turn on Zap</strong>.</li>
+  </ol>
+
+  <div class="callout">
+    <p><strong>Time zones matter.</strong> Always double-check the time zone in your scheduling step. If you set 9:00 AM but your account is in a different time zone than you expect, your automation may run while you are asleep — harmless for an email reminder, less harmless if it posts to a team channel at midnight.</p>
+  </div>
+
+  <h2>Safe scheduling habits</h2>
+  <ul>
+    <li><strong>Start slow.</strong> Once a day or once a week is plenty. You can increase frequency later.</li>
+    <li><strong>Avoid loops.</strong> Do not create an automation that triggers itself (for example, an email that creates a task that emails you about the task). Loops can run up your task usage quickly.</li>
+    <li><strong>Review monthly.</strong> Set a calendar reminder to look at your active automations once a month. Turn off anything you are not using.</li>
+    <li><strong>No secrets in scheduled runs.</strong> Scheduled automations run without you watching. Never schedule anything that sends passwords, API keys, or sensitive client data.</li>
+  </ul>
+
+  <h2>If your tool does not schedule</h2>
+  <p>If your chosen no-code tool lacks scheduling, you can pair it with a simple calendar event: set a repeating reminder for yourself to run the Zap manually. It is less automatic, but still saves thinking time.</p>
+
+  <p><a href="humans-in-the-loop.html">Next chapter: Keeping humans in the loop &rarr;</a></p>
+</main>
+
+<footer class="site">
+  <p><span class="credit">Credit:</span> Asdale Dynamics, LLC — beginner-friendly AI education, books, and practical tools. Indiana, formed October 2026.</p>
+  <p>Licensed under the MIT License. Copyright (c) 2026 Asdale Dynamics, LLC. See <a href="../LICENSE">LICENSE</a>.</p>
+</footer>
+</body>
+</html>

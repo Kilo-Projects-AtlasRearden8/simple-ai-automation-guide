@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2. Connecting apps with no-code tools — Simple AI Automation Guide</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+
+<header class="site-header site">
+  <div class="site-title">Simple AI Automation Guide</div>
+  <p class="site-tagline">Plain English, step by step &middot; Chapter 2 of 5</p>
+  <p class="site-credit">Created by <strong>Asdale Dynamics, LLC</strong> &middot; Indiana, formed October 2026</p>
+</header>
+
+<nav class="site">
+  <ol>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="intro.html">1. What is AI automation?</a></li>
+    <li><a href="connecting-apps.html" class="active">2. Connecting apps (no-code)</a></li>
+    <li><a href="scheduling.html">3. Scheduling tasks</a></li>
+    <li><a href="humans-in-the-loop.html">4. Humans in the loop</a></li>
+    <li><a href="worksheet.html">5. Printable worksheet</a></li>
+  </ol>
+</nav>
+
+<main class="site" id="content">
+  <h1>Connecting apps with no-code tools</h1>
+
+  <p>"No-code" means you build the connection by clicking and choosing, not by writing code. Think of it like building with LEGO bricks: you pick a trigger ("when this happens") and one or more actions ("then do that").</p>
+
+  <h2>Popular no-code tools</h2>
+  <table>
+    <thead>
+      <tr><th>Tool</th><th>Best for</th><th>Free tier?</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Zapier</td><td>Simple two-app connections, easy to learn</td><td>Yes (limited)</td></tr>
+      <tr><td>Make (formerly Integromat)</td><td>Visual workflow builder, more steps for free</td><td>Yes (generous)</td></tr>
+      <tr><td>Microsoft Power Automate</td><td>If you already use Office 365</td><td>Yes (limited)</td></tr>
+      <tr><td>IFTTT</td><td>Very simple home/app connections</td><td>Yes</td></tr>
+    </tbody>
+  </table>
+  <p>This chapter uses <strong>Zapier</strong> as the main example, because it is the most beginner-friendly. The ideas transfer to Make and Power Automate.</p>
+
+  <h2>Anatomy of an automation</h2>
+  <p>Every Zap (Zapier's word for an automation) has two parts:</p>
+  <ol>
+    <li><strong>Trigger</strong> — The event that starts it. Example: "New email in Gmail."</li>
+    <li><strong>Action</strong> — What happens next. Example: "Save attachment to Google Drive."</li>
+  </ol>
+  <p>You can add more actions after the first one. Example: "Save attachment to Google Drive, then send me a Slack message, then log the row in a Google Sheet."</p>
+
+  <h2>Step-by-step: your first Zap</h2>
+  <p>We will connect Gmail to Google Drive: whenever you receive an email with an attachment, save the attachment to a folder called "AI Automation Inbox."</p>
+
+  <h3>Step 1: Create a free Zapier account</h3>
+  <p>Go to zapier.com and sign up with an email address. Use the free plan to start.</p>
+  <div class="callout">
+    <p><strong>Privacy tip:</strong> Use a dedicated email address for automations if you have one, and never paste passwords, API keys, or patient/client data into tool descriptions. This guide is local-first and secret-free by design.</p>
+  </div>
+
+  <h3>Step 2: Click "Create Zap"</h3>
+  <p>Give it a name, like "Save Gmail attachments to Drive."</p>
+
+  <h3>Step 3: Choose the trigger</h3>
+  <ol>
+    <li>Search for <strong>Gmail</strong>.</li>
+    <li>Select the event <strong>New Attachment</strong>.</li>
+    <li>Connect your Gmail account when prompted (Zapier will ask to log in through Google).</li>
+    <li>Choose your inbox or label.</li>
+    <li>Click <strong>Continue</strong> and <strong>Test trigger</strong>. Zapier will show you a recent email with an attachment as a sample.</li>
+  </ol>
+
+  <h3>Step 4: Choose the action</h3>
+  <ol>
+    <li>Search for <strong>Google Drive</strong>.</li>
+    <li>Select the event <strong>Upload File</strong>.</li>
+    <li>Connect your Google Drive account.</li>
+    <li>Map the fields:
+      <ul>
+        <li><strong>Drive:</strong> Choose "My Drive" or a specific folder.</li>
+        <li><strong>File:</strong> Choose "Attachment" from the Gmail trigger.</li>
+        <li><strong>File Name:</strong> Choose "Attachment Name."</li>
+      </ul>
+    </li>
+    <li>Click <strong>Continue</strong> and <strong>Test action</strong>. Check your Google Drive folder to confirm the file appeared.</li>
+  </ol>
+
+  <h3>Step 5: Turn it on</h3>
+  <p>Click <strong>Turn on Zap</strong>. Your automation is now live.</p>
+
+  <h2>Step-by-step: add an AI step (optional)</h2>
+  <p>If your no-code tool has an AI step (Zapier has "AI by Zapier"; Make has AI modules), you can insert it between trigger and action:</p>
+  <p>Example flow:</p>
+  <ol>
+    <li><strong>Trigger:</strong> New email in Gmail.</li>
+    <li><strong>AI step:</strong> "Summarize this email in two sentences."</li>
+    <li><strong>Action:</strong> Send the summary to yourself as a Slack message or SMS.</li>
+  </ol>
+  <p>This is where automation becomes AI automation: the tool reads the email and writes something new from it.</p>
+
+  <h2>Common beginner mistakes</h2>
+  <ul>
+    <li><strong>Too many steps at once.</strong> Build one trigger + one action first. Test it. Then add more.</li>
+    <li><strong>Forgetting to test.</strong> Every step has a "Test" button. Use it before turning the Zap on.</li>
+    <li><strong>Leaving test Zaps on.</strong> Turn off or delete Zaps you were just experimenting with, so they do not run forever.</li>
+    <li><strong>Connecting the wrong accounts.</strong> Double-check which Gmail or Drive account is linked.</li>
+  </ul>
+
+  <h2>When you outgrow no-code</h2>
+  <p>No-code tools are wonderful, but they can get expensive as your task volume grows. If you find yourself paying a lot for simple moves, that is a good sign to look at lightweight scripts or local tools later. This guide keeps you in no-code territory because it is the gentlest place to start.</p>
+
+  <p><a href="scheduling.html">Next chapter: Scheduling tasks &rarr;</a></p>
+</main>
+
+<footer class="site">
+  <p><span class="credit">Credit:</span> Asdale Dynamics, LLC — beginner-friendly AI education, books, and practical tools. Indiana, formed October 2026.</p>
+  <p>Licensed under the MIT License. Copyright (c) 2026 Asdale Dynamics, LLC. See <a href="../LICENSE">LICENSE</a>.</p>
+</footer>
+</body>
+</html>
